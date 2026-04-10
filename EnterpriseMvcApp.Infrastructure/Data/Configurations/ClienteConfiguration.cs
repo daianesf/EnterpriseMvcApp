@@ -25,6 +25,9 @@ public class ClienteConfiguration : IEntityTypeConfiguration<Cliente>
         builder.Property(c => c.Telefone)
             .HasColumnType("varchar(20)");
 
+        builder.Property(c => c.Origem)
+            .HasColumnType("varchar(100)");
+
         builder.Property(c => c.Ativo)
             .IsRequired();
 

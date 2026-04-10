@@ -49,6 +49,9 @@ namespace EnterpriseMvcApp.Infrastructure.Data.Migrations
                         .IsRequired()
                         .HasColumnType("varchar(150)");
 
+                    b.Property<string>("Origem")
+                        .HasColumnType("varchar(100)");
+
                     b.Property<string>("Telefone")
                         .HasColumnType("varchar(20)");
 

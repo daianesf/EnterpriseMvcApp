@@ -20,6 +20,9 @@ public class ClienteViewModel
     [StringLength(20, ErrorMessage = "Telefone deve ter no máximo 20 caracteres.")]
     public string? Telefone { get; set; }
 
+    [StringLength(100, ErrorMessage = "Origem deve ter no máximo 100 caracteres.")]
+    public string? Origem { get; set; }
+
     public bool Ativo { get; set; } = true;
 
     public List<ContatoClienteViewModel> Contatos { get; set; } = new();

@@ -159,6 +159,7 @@ public class ClientesController : Controller
             CnpjCpf = cliente.CnpjCpf,
             Email = cliente.Email,
             Telefone = cliente.Telefone,
+            Origem = cliente.Origem,
             Ativo = cliente.Ativo
         };
     }
@@ -172,6 +173,7 @@ public class ClientesController : Controller
             CnpjCpf = cliente.CnpjCpf,
             Email = cliente.Email,
             Telefone = cliente.Telefone,
+            Origem = cliente.Origem,
             Ativo = cliente.Ativo,
             Contatos = cliente.Contatos.Select(c => new ContatoClienteViewModel
             {
@@ -194,6 +196,7 @@ public class ClientesController : Controller
             CnpjCpf = model.CnpjCpf?.Trim(),
             Email = model.Email?.Trim(),
             Telefone = model.Telefone?.Trim(),
+            Origem = model.Origem?.Trim(),
             Ativo = model.Ativo,
             Contatos = model.Contatos.Select(c => new ContatoCliente
             {
