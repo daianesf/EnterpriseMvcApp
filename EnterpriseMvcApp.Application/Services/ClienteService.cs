@@ -67,6 +67,7 @@ public class ClienteService : IClienteService
         atual.CnpjCpf = cliente.CnpjCpf?.Trim();
         atual.Email = cliente.Email?.Trim();
         atual.Telefone = cliente.Telefone?.Trim();
+        atual.Origem = cliente.Origem?.Trim();
         atual.Ativo = cliente.Ativo;
         atual.DataAtualizacao = DateTime.UtcNow;
 
@@ -138,6 +139,11 @@ public class ClienteService : IClienteService
         if (!string.IsNullOrWhiteSpace(cliente.Telefone) && cliente.Telefone.Trim().Length > 20)
         {
             throw new ArgumentException("Telefone deve ter no máximo 20 caracteres.", nameof(cliente));
+        }
+
+        if (!string.IsNullOrWhiteSpace(cliente.Telefone) && cliente.Telefone.Trim().Length > 100)
+        {
+            throw new ArgumentException("Origem deve ter no máximo 100 caracteres.", nameof(cliente));
         }
     }
 
