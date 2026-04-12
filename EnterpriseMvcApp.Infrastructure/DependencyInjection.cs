@@ -18,6 +18,9 @@ public static class DependencyInjection
         services.AddScoped<IClienteRepository, ClienteRepository>();
         services.AddScoped<IClienteService, ClienteService>();
 
+        services.AddScoped<IContatoRepository, ContatoRepository>();
+        services.AddScoped<IContatoService, ContatoService>();
+
         return services;
     }
 }
